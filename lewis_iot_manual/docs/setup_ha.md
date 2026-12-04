@@ -78,7 +78,7 @@ The guide is written based on the instructions provided by official HA website [
     ```
     sudo raspi-config
     ```
-    Go to System Options -> Hostname you will see the hostname of the RPI. Now you can visit the HA website by going to the browser and typing in the following url. Rembmer to change HOSTNAME to the actual hostname of your RPI.
+    Go to System Options -> Hostname you will see the hostname of the RPI. Now you can visit the HA website by going to the browser and typing in the following url. Remember to change HOSTNAME to the actual hostname of your RPI.
     ```
     http://HOSTNAME.local:8123/onboarding.html
     ```
