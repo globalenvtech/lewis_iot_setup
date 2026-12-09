@@ -8,8 +8,9 @@ project:
   #   - name: Kian Wee Chen
   copyright: '2026'
   toc:
-    - file: docs/intro.md
-    - file: docs/setup_ha.md
+    - file: docs/00_intro.md
+    - file: docs/01_setup_ha.md
+    - file: docs/02_int_zigbee_sonoff.md
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
 site:
   options:
