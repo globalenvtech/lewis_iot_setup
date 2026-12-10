@@ -1,6 +1,12 @@
+---
+authors: 
+  - Kian Wee Chen
+date: 2026-12-10
+---
 # Zigbee Integration with Sonoff Zigbee Adapter and Sonoff AirGuard TH Pressure Sensor
 
 ## Install Sonoff Zigbee Adapter with Zigbee Home Automation (ZHA) Integration
+- Useful guides for Sonoff Dongle Plus MG24 [Link](https://dongle.sonoff.tech/support/dongle-pmg24/)
 
 1. Plug in the Zigbee adapter to the usb port of your RPI controller. We are using the [SONOFF Zigbee/Thread USB Dongle | Dongle Plus MG24](https://sonoff.tech/en-us/products/sonoff-zigbee-thread-usb-dongle-dongle-plus-mg24).
 

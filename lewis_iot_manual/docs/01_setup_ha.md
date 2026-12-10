@@ -1,7 +1,7 @@
 ---
 authors: 
   - Kian Wee Chen
-date: 2026-12-04
+date: 2026-12-10
 ---
 # Installing Home Assistant (HA) on your RaspberryPi (RPI)-Based Computer
 
@@ -55,12 +55,12 @@ The guide is written based on the instructions provided by official HA website [
     ```
     mkdir ~/ha_install
     ```
-3. Go into the directory and create a compose.yml file for docker.
+3. Go into the directory and create a compose.yaml file for docker.
     ```
     cd ~/ha_install
-    nano compose.yml
+    nano compose.yaml
     ```
-    Copy and pase the following content into compose.yml file. Remember to change YOUR_DIRECTORY to a file path where you want to store your config files.
+    Copy and pase the following content into compose.yaml file. Remember to change YOUR_DIRECTORY to a file path where you want to store your config files.
     ```
     services:
         homeassistant:
