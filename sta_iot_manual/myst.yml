@@ -3,7 +3,7 @@ version: 1
 project:
   id: 54e162a5-3432-4de3-86ef-b2b73922e86f
   github: https://github.com/globalenvtech/lewis_iot_setup
-  title: Lewis Center IoT Setup
+  title: SensorThings API (STA) IoT Setup
   # authors:
   #   - name: Kian Wee Chen
   copyright: '2026'
