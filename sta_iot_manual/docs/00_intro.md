@@ -1,1 +1,1 @@
-# Lewis Center IoT Setup
+# SensorThings API (STA) IoT Setup
